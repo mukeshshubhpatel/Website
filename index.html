@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mukesh Kumar Patel — Health Informatics & AI</title>
+  <meta name="description" content="Research Software Developer & Health Informatics Specialist — AI, ML, NLP, EHR Analytics, Digital Twins.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS -->
+  <div id="scrollProgress"></div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">MKP<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero">
+      <canvas id="particleCanvas"></canvas>
+      <div class="hero-grid-overlay"></div>
+      <div class="container hero-container">
+        <div class="hero-available">
+          <span class="available-dot"></span>
+          Open to opportunities · Philadelphia, PA
+        </div>
+        <h1 class="hero-name">
+          Mukesh Kumar<br>
+          <span class="gradient-text">Patel</span>
+        </h1>
+        <p class="hero-role">
+          <span class="typewriter" id="typewriter"></span><span class="cursor-blink">|</span>
+        </p>
+        <p class="hero-bio">
+          M.S. Health Informatics · 4.0 GPA · 4+ years at the intersection of health data, research, and technology.
+          I build and study systems — predictive models, data pipelines, clinical NLP, and EHR-driven analytics — that translate messy real-world health data into decisions that improve care.
+        </p>
+        <div class="hero-chips">
+          <span>AI / ML</span><span>Clinical NLP</span><span>LLMs</span><span>EHR Analytics</span><span>Digital Twins</span><span>HIPAA</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <span>Get in Touch</span>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          </a>
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener" class="btn btn-ghost">View Publications ↗</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/mukeshpatel-413765154" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/mukeshshubhpatel" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub
+          </a>
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+            Scholar
+          </a>
+          <a href="mailto:mukeshshubhpatel@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Email
+          </a>
+        </div>
+      </div>
+      <a href="#about" class="hero-scroll">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-label reveal">About</div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h2 class="about-heading">Health data, analytics &amp; research —<br><span class="gradient-text">built to drive real outcomes.</span></h2>
+            <p>I'm a Health Informatics graduate and Research Software Developer at Temple University's Barnett College of Public Health — working where clinical data science, applied AI, epidemiological research, and health policy all intersect.</p>
+            <p>Over 4+ years I've led end-to-end work across the full data lifecycle: designing predictive models and clinical NLP pipelines, building interactive dashboards and EHR analytics tools, running statistical analyses on population-level datasets, and publishing findings that translate evidence into practice.</p>
+            <p>I hold 7 peer-reviewed publications, teach graduate-level NLP and health data science, and collaborate with clinicians, epidemiologists, and engineers alike — moving research from raw data to real-world decisions.</p>
+          </div>
+          <div class="stats-grid reveal">
+            <div class="stat-box">
+              <span class="stat-n gradient-text" data-target="4.0" data-decimal="1">0</span>
+              <span class="stat-l">GPA · M.S. Health Informatics</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n gradient-text" data-target="4" data-suffix="+">0</span>
+              <span class="stat-l">Years of Industry Experience</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n gradient-text" data-target="7">0</span>
+              <span class="stat-l">Peer-Reviewed Publications</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-n gradient-text" data-target="98" data-suffix="%">0</span>
+              <span class="stat-l">PII Anonymization Accuracy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-tinted">
+      <div class="container">
+        <div class="section-label reveal">Technical Skills</div>
+        <h2 class="section-h reveal">What I work with</h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-card-icon">💻</div>
+            <span class="skill-cat">Languages &amp; Tools</span>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">JavaScript</span>
+              <span class="tag">Docker</span><span class="tag">Git / GitHub</span><span class="tag">REST APIs</span>
+              <span class="tag">Azure</span><span class="tag">Neo4j</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-icon">🤖</div>
+            <span class="skill-cat">AI, ML &amp; NLP</span>
+            <div class="tags">
+              <span class="tag">RAG</span><span class="tag">LLMs (Llama 1–17B)</span><span class="tag">OpenAI API</span>
+              <span class="tag">Hugging Face</span><span class="tag">TensorFlow</span><span class="tag">scikit-learn</span>
+              <span class="tag">XGBoost / CatBoost</span><span class="tag">Vector Embeddings</span><span class="tag">NLP Pipelines</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-icon">📊</div>
+            <span class="skill-cat">Data &amp; Analytics</span>
+            <div class="tags">
+              <span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Power BI</span>
+              <span class="tag">Tableau</span><span class="tag">Jupyter</span><span class="tag">MySQL</span>
+              <span class="tag">Knowledge Graphs</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-icon">🏥</div>
+            <span class="skill-cat">Health Informatics</span>
+            <div class="tags">
+              <span class="tag">ICD-9 / ICD-10</span><span class="tag">HL7</span><span class="tag">FHIR</span>
+              <span class="tag">HIPAA</span><span class="tag">PHI De-identification</span><span class="tag">EHR Systems</span>
+              <span class="tag">OpenMRS</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-icon">☁️</div>
+            <span class="skill-cat">Cloud &amp; Databases</span>
+            <div class="tags">
+              <span class="tag">MS Azure</span><span class="tag">Databricks</span><span class="tag">Pinecone</span>
+              <span class="tag">Vector Databases</span><span class="tag">SQL Databases</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-label reveal">Experience</div>
+        <h2 class="section-h reveal">Where I've worked</h2>
+        <div class="timeline">
+
+          <div class="tl-item reveal">
+            <div class="tl-left">
+              <span class="tl-date">Jan 2026 — Present</span>
+            </div>
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-card-top">
+                <div>
+                  <h3 class="tl-role">Research Software Developer &amp; Teaching Assistant</h3>
+                  <p class="tl-org">Barnett College of Public Health, Temple University · Philadelphia, PA</p>
+                </div>
+                <span class="tl-badge">Current</span>
+              </div>
+              <ul class="tl-list">
+                <li>Designed and maintain the Intelligent Health Research (IHR) Lab website using JS, HTML, and Git.</li>
+                <li>Teaching Assistant for HIM 5299: Language Processing and Text Mining — mentored graduate students in NLP, LLMs, and machine learning.</li>
+                <li>Built an AI-powered chatbot for secondhand smoking cessation using Python, Streamlit, Hugging Face, Pinecone, and agentic AI frameworks.</li>
+                <li>Analyzed MIMIC-IV cohort of 9,240 deliveries (2.93% SMM rate), identifying preeclampsia (42.4%), preterm delivery (42.8%), and C-section (74.9%) as key risk factors.</li>
+                <li>Developed a RAG system using vector embeddings and Pinecone for context-aware clinical information retrieval.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <div class="tl-left">
+              <span class="tl-date">Sep 2023 — Dec 2025</span>
+            </div>
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-card-top">
+                <div>
+                  <h3 class="tl-role">Graduate Research Assistant &amp; Adjunct Instructor</h3>
+                  <p class="tl-org">Temple University · Philadelphia, PA</p>
+                </div>
+              </div>
+              <ul class="tl-list">
+                <li>Adjunct Instructor for HIM 1055: IT Applications for Health — designed course materials, taught EHR/FHIR concepts, mentored undergraduates.</li>
+                <li>Designed a real-time Digital Twin framework for T2D patients integrating ML and Social Determinants of Health (SDoH).</li>
+                <li>Built Random Forest &amp; XGBoost models on EHR data — <strong>ROC-AUC 0.82</strong> for T2D ED visit prediction.</li>
+                <li>Developed Mask-PII: hybrid PII anonymization tool (Regex + spaCy + Presidio) — <strong>F1 96%, Precision 97%</strong> — published at IEEE ICHI 2026.</li>
+                <li>Built CatBoost CDSS integrated with LLaMA (1B, 17B) to predict 30-day T2D re-admissions and generate clinical recommendations.</li>
+                <li>Applied NLP to identify cybersecurity curriculum gaps across CAHIIM-accredited HIM programs nationwide.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <div class="tl-left">
+              <span class="tl-date">Jul 2019 — Mar 2023</span>
+            </div>
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <h3 class="tl-role">Embedded Firmware Developer</h3>
+              <p class="tl-org">Aeidth Technologies Pvt. Ltd. · Noida, India</p>
+              <ul class="tl-list" style="margin-top:0.85rem">
+                <li>Developed 4G LTE/GSM gateway firmware for smart energy metering using the Quectel 4G module.</li>
+                <li>Built a custom BLE communication library and handshaking protocol for Light Electric Vehicles (2-wheeler scooters).</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-tinted">
+      <div class="container">
+        <div class="section-label reveal">Featured Projects</div>
+        <h2 class="section-h reveal">Research &amp; Systems I've Developed</h2>
+        <div class="proj-grid">
+
+          <div class="proj-card tilt-card reveal">
+            <div class="proj-glow"></div>
+            <div class="proj-top">
+              <span class="proj-icon">🩺</span>
+              <span class="proj-badge">Published</span>
+            </div>
+            <h3>Digital Twin for T2D Patient Management</h3>
+            <p>Designed a real-time digital twin framework for Type 2 Diabetes patients that integrates EHR-derived ML predictions with Social Determinants of Health (SDoH). The system continuously updates a virtual patient model to forecast disease progression, flag ED visit risk, and surface personalized care recommendations for clinicians — bridging clinical informatics with live patient data.</p>
+            <div class="proj-footer">
+              <div class="tags">
+                <span class="tag">Python</span><span class="tag">ML</span><span class="tag">EHR Analytics</span><span class="tag">SDoH</span><span class="tag">Digital Twin</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card tilt-card reveal">
+            <div class="proj-glow"></div>
+            <div class="proj-top">
+              <span class="proj-icon">🔒</span>
+              <span class="proj-badge">IEEE ICHI 2026</span>
+            </div>
+            <h3>Mask-PII: Clinical Text Anonymization</h3>
+            <p>Built a three-layer hybrid pipeline — Regex patterns, spaCy Named Entity Recognition, and Microsoft Presidio — to automatically de-identify Protected Health Information (PHI) from clinical notes. Achieved Precision 97%, Recall 95%, and F1 96% on benchmark datasets. Shipped as a FastAPI web application with color-coded real-time output, making it accessible to non-technical clinical staff. Accepted at IEEE ICHI 2026.</p>
+            <div class="proj-footer">
+              <div class="tags">
+                <span class="tag">Python</span><span class="tag">spaCy</span><span class="tag">Presidio</span><span class="tag">FastAPI</span><span class="tag">NLP</span><span class="tag">HIPAA</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card tilt-card reveal">
+            <div class="proj-glow"></div>
+            <div class="proj-top">
+              <span class="proj-icon">💬</span>
+              <span class="proj-badge">Agentic AI</span>
+            </div>
+            <h3>Smoking Cessation RAG Chatbot</h3>
+            <p>Developed a conversational AI chatbot to support secondhand smoking cessation for parents of at-risk children. Uses a Retrieval-Augmented Generation (RAG) architecture with Pinecone vector search and fine-tuned Hugging Face models to deliver contextually grounded, evidence-based guidance. Built with agentic AI frameworks for multi-turn reasoning and deployed via Streamlit for clinical pilot testing.</p>
+            <div class="proj-footer">
+              <div class="tags">
+                <span class="tag">Streamlit</span><span class="tag">Hugging Face</span><span class="tag">Pinecone</span><span class="tag">RAG</span><span class="tag">Agentic AI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card tilt-card reveal">
+            <div class="proj-glow"></div>
+            <div class="proj-top">
+              <span class="proj-icon">📈</span>
+              <span class="proj-badge">ROC-AUC 0.82</span>
+            </div>
+            <h3>T2D Emergency Visit Prediction</h3>
+            <p>Trained and compared Random Forest and XGBoost classifiers on MIMIC-IV EHR data (9,240+ T2D-linked encounters) to predict unplanned ED visits. Applied advanced feature engineering — lab trends, medication history, SDoH flags — achieving ROC-AUC 0.82. Analysis surfaced preeclampsia (42.4%), preterm delivery (42.8%), and C-section (74.9%) as leading risk factors, informing proactive care protocols.</p>
+            <div class="proj-footer">
+              <div class="tags">
+                <span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">scikit-learn</span><span class="tag">MIMIC-IV</span><span class="tag">Feature Engineering</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card tilt-card reveal">
+            <div class="proj-glow"></div>
+            <div class="proj-top">
+              <span class="proj-icon">📱</span>
+              <span class="proj-badge">Published</span>
+            </div>
+            <h3>iBreastCheck — Rural mHealth Screening</h3>
+            <p>Designed and published an offline-capable mobile health application enabling breast cancer self-screening in low-connectivity rural Ethiopia. Integrated with OpenMRS via FHIR/HL7 APIs to sync patient records when connectivity is available. Health Extension Workers (HEWs) use a structured risk assessment workflow, enabling early detection in resource-constrained settings where specialist access is absent.</p>
+            <div class="proj-footer">
+              <div class="tags">
+                <span class="tag">OpenMRS</span><span class="tag">FHIR</span><span class="tag">HL7</span><span class="tag">mHealth</span><span class="tag">Global Health</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card tilt-card reveal">
+            <div class="proj-glow"></div>
+            <div class="proj-top">
+              <span class="proj-icon">⚕️</span>
+              <span class="proj-badge">LLaMA 1B &amp; 17B</span>
+            </div>
+            <h3>CatBoost CDSS + LLM Clinical Advisor</h3>
+            <p>Built a two-stage Clinical Decision Support System: a CatBoost gradient boosting model predicts 30-day T2D readmission risk from structured EHR data, then LLaMA (1B and 17B) interprets those predictions to generate plain-language clinical recommendations for care teams. Bridges structured ML predictions with generative AI to make risk scores actionable at the point of care.</p>
+            <div class="proj-footer">
+              <div class="tags">
+                <span class="tag">CatBoost</span><span class="tag">LLaMA</span><span class="tag">LLMs</span><span class="tag">Python</span><span class="tag">CDSS</span><span class="tag">EHR</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card tilt-card reveal">
+            <div class="proj-glow"></div>
+            <div class="proj-top">
+              <span class="proj-icon">🗺️</span>
+              <span class="proj-badge">Published 2025</span>
+            </div>
+            <h3>India Digital Health Disparities — ABDM Analysis</h3>
+            <p>Conducted a state-level statistical analysis of digital health adoption across all Indian states using ABDM open data: ABHA health IDs, eSanjeevani teleconsultation volumes, and ABDM-linked facility counts. Pearson correlation analysis revealed r=0.90 between ABHA registration and teleconsultation uptake, with pronounced regional disparities — providing data-driven evidence to inform equitable national health policy.</p>
+            <div class="proj-footer">
+              <div class="tags">
+                <span class="tag">Python</span><span class="tag">Statistical Analysis</span><span class="tag">seaborn</span><span class="tag">Health Policy</span><span class="tag">ABDM</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card tilt-card reveal">
+            <div class="proj-glow"></div>
+            <div class="proj-top">
+              <span class="proj-icon">📚</span>
+              <span class="proj-badge">IEEE 2026</span>
+            </div>
+            <h3>NLP in Health Professions Education — Scoping Review</h3>
+            <p>Led a systematic scoping review following PRISMA-ScR guidelines, screening and synthesizing 64 peer-reviewed studies (2015–2026) on NLP and AI applications in health professions education. Mapped findings to 7 thematic domains — automated assessment, clinical documentation training, virtual patients, LLM-based tutoring, and more — providing a structured evidence base for educators and researchers building the next generation of AI-powered health education tools. Published in IEEE 2026.</p>
+            <div class="proj-footer">
+              <div class="tags">
+                <span class="tag">NLP</span><span class="tag">LLMs</span><span class="tag">PRISMA-ScR</span><span class="tag">Systematic Review</span><span class="tag">Health Education</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-label reveal">Publications</div>
+        <h2 class="section-h reveal">Research &amp; writing</h2>
+        <div class="pub-list">
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener" class="pub-row reveal">
+            <div class="pub-num">01</div>
+            <div class="pub-content">
+              <h3>DT4PCP: A Digital Twin Framework for Personalized Care Planning Applied to Type 2 Diabetes Management</h3>
+              <p class="pub-meta"><span class="pub-venue">Temple University</span><span class="pub-year">2025</span></p>
+            </div>
+            <div class="pub-arrow">↗</div>
+          </a>
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener" class="pub-row reveal">
+            <div class="pub-num">02</div>
+            <div class="pub-content">
+              <h3>Predicting Emergency Department Visits for Patients with Type II Diabetes</h3>
+              <p class="pub-meta"><span class="pub-venue">Temple University</span></p>
+            </div>
+            <div class="pub-arrow">↗</div>
+          </a>
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener" class="pub-row reveal">
+            <div class="pub-num">03</div>
+            <div class="pub-content">
+              <h3>Informatics-Driven Integration of OpenMRS and iBreastCheck to Strengthen Community-Based Cancer Screening in Ethiopia</h3>
+              <p class="pub-meta"><span class="pub-venue">Temple University</span></p>
+            </div>
+            <div class="pub-arrow">↗</div>
+          </a>
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener" class="pub-row reveal">
+            <div class="pub-num">04</div>
+            <div class="pub-content">
+              <h3>The Current Landscape of Cybersecurity Training in CAHIIM Accredited Programs</h3>
+              <p class="pub-meta"><span class="pub-venue">Temple University</span></p>
+            </div>
+            <div class="pub-arrow">↗</div>
+          </a>
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener" class="pub-row reveal">
+            <div class="pub-num">05</div>
+            <div class="pub-content">
+              <h3>Mask-PII: A Hybrid System for Anonymizing Personally Identifiable Information in Health Data</h3>
+              <p class="pub-meta"><span class="pub-venue">IEEE ICHI 2026</span><span class="pub-tag">F1 96%</span><span class="pub-year">2026</span></p>
+            </div>
+            <div class="pub-arrow">↗</div>
+          </a>
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener" class="pub-row reveal">
+            <div class="pub-num">06</div>
+            <div class="pub-content">
+              <h3>Regional Disparities in Digital Health Adoption Across Indian States: An Analysis of ABHA IDs, eSanjeevani Teleconsultations, and ABDM Infrastructure</h3>
+              <p class="pub-meta"><span class="pub-venue">Temple University &amp; Fox Chase Cancer Center</span><span class="pub-year">2025</span></p>
+            </div>
+            <div class="pub-arrow">↗</div>
+          </a>
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener" class="pub-row reveal">
+            <div class="pub-num">07</div>
+            <div class="pub-content">
+              <h3>Natural Language Processing in Health Professions Education: A Scoping Review</h3>
+              <p class="pub-meta"><span class="pub-venue">IEEE 2026</span><span class="pub-tag">64 Studies</span><span class="pub-year">2026</span></p>
+            </div>
+            <div class="pub-arrow">↗</div>
+          </a>
+        </div>
+        <div class="text-center reveal">
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener" class="btn btn-outline-dark">View all on Google Scholar ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section section-tinted">
+      <div class="container">
+        <div class="section-label reveal">Education &amp; Certifications</div>
+        <h2 class="section-h reveal">Academic background</h2>
+        <div class="edu-row">
+          <div class="edu-card reveal">
+            <div class="edu-year">2023 — 2025</div>
+            <h3>M.S. Health Informatics</h3>
+            <p>Temple University · Philadelphia, PA</p>
+            <span class="badge-green">GPA 4.0 / 4.0</span>
+          </div>
+          <div class="edu-card reveal">
+            <div class="edu-year">2014 — 2018</div>
+            <h3>B.Tech — Electrical, Electronics &amp; Communications Engineering</h3>
+            <p>Indraprastha Engineering College · India</p>
+          </div>
+        </div>
+        <div class="cert-block reveal">
+          <p class="cert-label">Certifications</p>
+          <div class="cert-tags">
+            <span>Microsoft PL-400 (Power Platform Developer)</span>
+            <span>Microsoft PL-300 (Power BI Data Analyst)</span>
+            <span>Advanced AI: NLP for Clinical Datasets</span>
+            <span>Career Essentials in Data Analysis — Microsoft &amp; LinkedIn</span>
+            <span>Python for Data Science &amp; Healthcare</span>
+            <span>SQL for Data Analysis</span>
+            <span>CITI Program: Privacy &amp; Governance</span>
+            <span>Introduction to Data Warehouses</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-dark">
+      <canvas id="contactCanvas"></canvas>
+      <div class="container contact-container">
+        <div class="section-label eyebrow-dark reveal">Contact</div>
+        <h2 class="contact-heading reveal">Let's work<br><span class="gradient-text">together.</span></h2>
+        <p class="contact-sub reveal">Open to research collaborations, industry roles, and consulting engagements in AI/ML, health informatics, and clinical NLP.</p>
+        <div class="contact-links reveal">
+          <a href="mailto:mukeshshubhpatel@gmail.com" class="contact-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            mukeshshubhpatel@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/mukeshpatel-413765154" target="_blank" rel="noopener" class="contact-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/mukeshshubhpatel" target="_blank" rel="noopener" class="contact-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub
+          </a>
+          <a href="https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en" target="_blank" rel="noopener" class="contact-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+            Google Scholar
+          </a>
+        </div>
+        <p class="contact-phone reveal">📞 +1 (215) 429-3136</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2025 Mukesh Kumar Patel</span>
+      <span>Philadelphia, PA · Health Informatics &amp; AI</span>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
