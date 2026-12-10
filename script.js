@@ -79,9 +79,9 @@ backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 's
 
 /* ===== TYPEWRITER ===== */
 const roles = [
-  'Research Software Developer',
   'Health Informatics Specialist',
-  'AI / ML Engineer',
+  'Healthcare Data Engineer',
+  'Clinical AI / ML Developer',
   'Clinical NLP Researcher'
 ];
 const twEl = document.getElementById('typewriter');
@@ -176,7 +176,15 @@ function initParticles(canvasId, opts = {}) {
     particles = Array.from({ length: config.count }, () => new Dot());
   };
 
+  let visible = true;
+  new IntersectionObserver(([e]) => {
+    const was = visible;
+    visible = e.isIntersecting;
+    if (visible && !was) requestAnimationFrame(loop);
+  }).observe(canvas);
+
   const loop = () => {
+    if (!visible) return; // pause when canvas is off-screen
     ctx.clearRect(0, 0, W, H);
     for (let i = 0; i < particles.length; i++) {
       particles[i].update();
@@ -204,8 +212,15 @@ function initParticles(canvasId, opts = {}) {
   window.addEventListener('resize', () => { resize(); particles.forEach(p => p.reset()); }, { passive: true });
 }
 
-initParticles('particleCanvas', { count: 80, speed: 0.3 });
-initParticles('contactCanvas', { count: 50, speed: 0.25, opacity: 0.3 });
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reduceMotion) {
+  initParticles('particleCanvas', { count: 80, speed: 0.3 });
+  initParticles('contactCanvas', { count: 50, speed: 0.25, opacity: 0.3 });
+}
+
+/* ===== FOOTER YEAR ===== */
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 /* ===== 3D CARD TILT ===== */
 document.querySelectorAll('.tilt-card').forEach(card => {
