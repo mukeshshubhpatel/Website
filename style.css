@@ -1097,3 +1097,7 @@ footer {
   .stats-grid { grid-template-columns: 1fr; }
   .contact-links { flex-direction: column; align-items: center; }
 }
+
+.pub-links { display: inline-flex; gap: 0.4rem; flex-wrap: wrap; }
+.pub-link { text-decoration: none; transition: background 0.2s, color 0.2s; }
+.pub-link:hover { background: var(--c); color: #fff; }
