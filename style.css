@@ -726,15 +726,10 @@ body {
 .proj-footer { margin-top: auto; }
 
 /* ===== LIVE APPLICATIONS (same card style as "What I work with") ===== */
-.app-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.25rem;
-}
 .app-card { display: flex; flex-direction: column; }
 .app-shot {
   display: block;
-  height: 150px;
+  aspect-ratio: 1887 / 969;   /* same shape for both screenshots, so the rows below line up */
   margin-bottom: 1.1rem;
   border-radius: var(--r-sm);
   overflow: hidden;
@@ -786,11 +781,6 @@ body {
   margin-top: 1.25rem;
   font-size: 0.78rem;
   color: var(--text-light);
-  text-align: center;
-}
-@media (max-width: 600px) {
-  .app-grid { grid-template-columns: 1fr; }
-  .app-shot { height: 170px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .app-dot { animation: none; }
