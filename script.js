@@ -268,3 +268,4 @@ document.querySelectorAll('#apps a.btn[href*="onrender.com"]').forEach(btn => {
     setTimeout(() => { btn.textContent = label; }, 8000);
   });
 });
+document.querySelectorAll('#apps a.app-url').forEach(a => a.addEventListener('click', wakeApps));
