@@ -356,6 +356,7 @@ body {
   color: rgba(255,255,255,0.25);
   animation: heroScroll 2.5s ease-in-out infinite;
   text-decoration: none;
+  z-index: 2;  /* sit above .hero-container (z-index 1) so the arrow can be clicked */
 }
 .hero-scroll svg { width: 30px; height: 30px; }
 @keyframes heroScroll {
@@ -496,6 +497,7 @@ body {
   mask-composite: exclude;
   opacity: 0;
   transition: opacity 0.3s;
+  pointer-events: none;  /* decorative border only: let clicks reach the links inside the card */
 }
 .skill-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); }
 .skill-card:hover::after { opacity: 1; }
