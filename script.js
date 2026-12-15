@@ -245,3 +245,26 @@ document.querySelectorAll('.tilt-card').forEach(card => {
     card.style.transform = '';
   });
 });
+
+// ===== WAKE LIVE APPS =====
+// The live demos run on Render's free plan, which puts them to sleep when idle; the first visit then
+// waits up to a minute. Wake them as soon as the portfolio opens, so they are ready by the time a
+// visitor reaches the Live Applications section, and show that the app is starting on click.
+const APP_WAKE_URLS = [
+  'https://final-pii-anonymization.onrender.com/health',
+  'https://shs-cessation-api.onrender.com/health',
+];
+function wakeApps() {
+  APP_WAKE_URLS.forEach(u => fetch(u, { mode: 'no-cors', cache: 'no-store' }).catch(() => {}));
+}
+wakeApps();
+setInterval(wakeApps, 10 * 60 * 1000);  // keep them awake only while someone has the page open
+
+document.querySelectorAll('#apps a.btn[href*="onrender.com"]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    wakeApps();
+    const label = btn.textContent;
+    btn.textContent = 'Opening… first load can take up to a minute';
+    setTimeout(() => { btn.textContent = label; }, 8000);
+  });
+});
