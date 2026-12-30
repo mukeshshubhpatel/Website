@@ -253,6 +253,7 @@ document.querySelectorAll('.tilt-card').forEach(card => {
 const APP_WAKE_URLS = [
   'https://final-pii-anonymization.onrender.com/health',
   'https://shs-cessation-api.onrender.com/health',
+  'https://medication-safety-platform.vercel.app/api/v1/health',
 ];
 function wakeApps() {
   APP_WAKE_URLS.forEach(u => fetch(u, { mode: 'no-cors', cache: 'no-store' }).catch(() => {}));
